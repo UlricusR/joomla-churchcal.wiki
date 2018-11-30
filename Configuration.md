@@ -1,7 +1,7 @@
 ## Basic configuration
 The following fields are available in the backend of Joomla! ChurchCal:
 * ChurchCal URL: The URL of the ChurchTools Calendar, e.g.: `https://my-domain.de/index.php?q=churchcal/ajax`. It is important to add /ajax at the end of your URL.
-* Calendar IDs: The category IDs of the calendars to be displayed as comma separated list without any blanks, e.g.: `1,2,4`.
+* Calendar IDs: The category IDs of the calendars to be displayed as comma separated list without any blanks, e.g.: `1,2,4`. It is important that these calendars are open for public access, otherwise you couldn't see anything except if you're logged in.
 * From day: The day to start displaying events from, e.g. 0 for current day, 7 for in a week, etc.; default: `0`
 * To day: The day to end displaying events, e.g. 14 for in two weeks, etc.; default: `14`
 * Sorting: The sorting order (ascending or descending); default: ascending
