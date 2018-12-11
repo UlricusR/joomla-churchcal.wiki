@@ -15,6 +15,6 @@ The following fields are available in the backend of Joomla! ChurchCal:
 * Show end time: Whether or not to display the end time; default: No
 * End time separator: The string separating the start time from the end time; default: - (minus without blanks)
 * Description separator: The string separating the date/time from the description; default: : (colon followed by a blank)
-* Line break before description: Adds a line break after date/time resp. before the description
+* Line break before description: Adds a line break after date/time resp. before the description; default: No
 ## Advanced configuration
 * Module class suffix: You can enter the `<div>` class name here and use Joomla!'s custom.css to format your calendar entry.
